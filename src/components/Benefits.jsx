@@ -1,4 +1,4 @@
-import Section from './section'
+import Section from './Section'
 import Heading from './Heading'
 import { benefits } from '../constant'
 import Arrow from '../assets/svg/Arrow'
