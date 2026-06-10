@@ -1,6 +1,6 @@
-import Section from "./section";
+import Section from "./Section";
 import Heading from "./Heading";
-import { service1, service2, service3, check, brainwave, } from "../assets";
+import { service1, service2, service3, check, } from "../assets";
 import { brainwaveServices, brainwaveServicesIcons } from "../constant";
 import Generating from "./generating";
 import { Gradient, PhotoChatMessage, VideoBar, VideoChatMessage } from './design/Services'
